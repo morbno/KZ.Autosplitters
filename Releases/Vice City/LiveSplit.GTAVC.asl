@@ -491,7 +491,7 @@ startup
 		{"Pole Position", "BUYPRO4"},
 	}) {
 		settings.Add(asset.Key + " (purchase)", false, asset.Key);
-		vars.missionStarts.Add(asset.Key, asset.Value);
+		vars.missionStarts.Add(asset.Key + " (purchase)", asset.Value);
 	}
 
 	// Asset (start) headers (includes Mansion and Printworks).
